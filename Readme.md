@@ -1,85 +1,43 @@
-# 👋 Hi, I’m 2b53 / lin
+# Lin / 2b53
 
-Security enthusiast & junior penetration tester with a strong focus on  
-**hands‑on exploitation, attack simulation, and tooling development**.
+Blue team and DFIR, based in Erkelenz, Germany. I analyze disks, memory, logs and network traffic, and I use offensive labs to understand the traces an attack leaves behind.
 
-I build and study **offensive security frameworks**, analyze real-world attack
-chains, and continuously improve my skills through labs, CTFs, and research.
+**[2b53.de](https://2b53.de)** · [Labs](https://2b53.de/en/labs) · [Projects](https://2b53.de/en/projects) · [Blog](https://2b53.de/en/blog)
 
----
+## Focus
 
-## 🔐 Focus Areas
+| Blue | Red |
+|---|---|
+| Disk and artifact forensics | Active Directory and pivoting |
+| Memory and malware analysis | Web and network pentesting |
+| Network, WiFi and log analysis | Attack chain simulation in labs |
 
-- DFIR
-- Penetration Testing (Web, Network, AD basics, )
-- Offensive Security Tooling
-- Exploits / malware analyze 
-- Bluetooth / BLE Security
-- Attack Chain Simulation
-- Linux & Windows Internals (fundamentals)
----
+## Hack The Box
 
-## 🧪 Projects
+Certified Pro Labs: **Offshore**, **Wanderer**, **Ifrit**, **Dante**, **Shinra**, **P.O.O.**, **Heron** and **Intercept**.
 
-### 🛠 Khora Security Testing Framework
-**Modular penetration testing & attack simulation framework (Python)**
+Progress, seasons and solved Sherlocks are on [2b53.de/en/labs](https://2b53.de/en/labs). Profile: [Hack The Box](https://app.hackthebox.com/users/2386582)
 
-- Full chain or single module execution
-- Web, network, Bluetooth & SMB attack modules
-- Designed for labs, training environments & research
-- Cross-platform core (Linux / Windows)
+## Public repositories
 
-> ⚠️ Educational & authorized use only
+| Repository | What it is |
+|---|---|
+| [Public-Haruko](https://github.com/2b53/Public-Haruko) | Discord bot for server management and moderation (Python) |
+| [catsniff](https://github.com/2b53/catsniff) | Exploit scripts and proof-of-concepts from lab work (Python) |
+| [Projekt-html](https://github.com/2b53/Projekt-html) | Static website with plain HTML and CSS |
+| [Ashley](https://github.com/2b53/Ashley) | Policy and documentation |
 
----
-## 🧰 Tools & Practical Experience
+## Tools
 
-### DFIR & Forensics
-- **Sleuth Kit / Autopsy** – Disk image analysis, timeline creation
-- **EZTools** – Windows artefact parsing (Registry, LNKs, JumpLists)
-- **Sysinternals** – Process, persistence & autoruns investigation
-- **Volatility (basic)** – Memory artefact extraction
+- **Forensics:** Autopsy, Sleuth Kit, EZTools, Sysinternals, Volatility
+- **Malware:** PEStudio, HxD, exiftool
+- **Network:** Wireshark, Nmap
+- **Languages and systems:** Python, HTML, MySQL, Linux, Windows
 
-### Malware & Reverse Engineering
-- **PEStudio** – Static PE analysis & indicators
-- **HxD / HexTools** – Binary inspection & structure analysis
-- **exiftool** – Metadata extraction & file attribution
+## TryHackMe
 
-### Network & Logs
-- **Wireshark** – Traffic inspection & protocol analysis
-- **Custom parsers** – Log correlation & IOC extraction
+[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/2b53.png)](https://tryhackme.com/p/2b53)
 
-## 💻 Tech Stack
+## Contact
 
-### 🔐 Security & Pentesting
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat)
-![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=flat)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-
----
-
-### 🌐 Web & Backend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
----
-
-## 🎓 Learning & Platforms
-![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat&logo=hackthebox&logoColor=black)
-**HTB Academy**
-- Targets compromised: **112**
-- Focus: Web, Network, AD, Linux,  Exploitation fundamentals
-
-**TryHackme**
-
-
-[![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/2b53.png)](https://tryhackme.com/p/2b53)
-
-## 📫 Contact
-
-- Discord: **2b53**
-- GitHub: https://github.com/2b53
-- Hackthebox : https://app.hackthebox.com/users/2386582
+Discord: **2b53**
