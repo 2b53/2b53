@@ -2,7 +2,7 @@
 
 Blue team and DFIR, based in Erkelenz, Germany. I analyze disks, memory, logs and network traffic, and I use offensive labs to understand the traces an attack leaves behind.
 
-**[2b53.de](https://2b53.de)** · [Labs](https://2b53.de/en/labs) · [Projects](https://2b53.de/en/projects) · [Blog](https://2b53.de/en/blog)
+**[2b53.de](https://2b53.de)** · [Labs](https://2b53.de/en/labs) · [Projects](https://2b53.de/en/projects)
 
 ## Focus
 
