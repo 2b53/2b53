@@ -14,7 +14,7 @@ Blue team and DFIR, based in Erkelenz, Germany. I analyze disks, memory, logs an
 
 ## Hack The Box
 
-Certified Pro Labs: **Offshore**, **Wanderer**, **Ifrit**, **Dante**, **Shinra**, **P.O.O.**, **Heron** and **Intercept**.
+Certified Pro Labs: **Wutai**, **Offshore**, **Wanderer**, **Ifrit**, **Dante**, **Shinra**, **P.O.O.**, **Heron** and **Intercept**.
 
 Progress, seasons and solved Sherlocks are on [2b53.de/en/labs](https://2b53.de/en/labs). Profile: [Hack The Box](https://app.hackthebox.com/users/2386582)
 
