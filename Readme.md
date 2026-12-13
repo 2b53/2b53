@@ -23,7 +23,6 @@ Progress, seasons and solved Sherlocks are on [2b53.de/en/labs](https://2b53.de/
 | Repository | What it is |
 |---|---|
 | [Public-Haruko](https://github.com/2b53/Public-Haruko) | Discord bot for server management and moderation (Python) |
-| [catsniff](https://github.com/2b53/catsniff) | Exploit scripts and proof-of-concepts from lab work (Python) |
 | [Projekt-html](https://github.com/2b53/Projekt-html) | Static website with plain HTML and CSS |
 | [Ashley](https://github.com/2b53/Ashley) | Policy and documentation |
 
